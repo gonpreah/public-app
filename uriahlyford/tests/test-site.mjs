@@ -41,6 +41,23 @@ for (const [name, vp, scheme] of [['phone', { width: 390, height: 844 }, 'light'
   await page.close();
 }
 
+for (const [name, vp] of [['story-phone', { width: 390, height: 844 }], ['story-desktop', { width: 1280, height: 860 }]]) {
+  const page = await browser.newPage({ viewport: vp });
+  page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+  await page.goto(base + '/story/');
+  const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  ok(over <= 0, `${name}: no sideways scroll (${over}px)`);
+  const missing = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && !document.querySelector(h)));
+  ok(missing.length === 0, `${name}: every year chip has its year ${missing.join(' ')}`);
+  const broken = await page.evaluate(async () => (await Promise.all([...document.images].map(async i => { i.loading = 'eager'; await i.decode().catch(() => {}); return i.naturalWidth ? null : i.getAttribute('src'); }))).filter(Boolean));
+  ok(broken.length === 0, `${name}: every photo loads ${broken.join(' ')}`);
+  await page.close();
+}
+const storyHtml = await readFile(join(root, 'story', 'index.html'), 'utf8');
+ok(!/weebly|campaign-archive|eepurl|mailchi\.mp/i.test(storyHtml), 'the story page links no old blog or Mailchimp');
+const home = await readFile(join(root, 'index.html'), 'utf8');
+for (const id of [...home.matchAll(/href="\/story\/#([a-z0-9-]+)"/g)].map(m => m[1])) ok(storyHtml.includes(`id="${id}"`), `home links to story entry ${id}`);
+
 const html = await readFile(join(root, 'index.html'), 'utf8');
 ok(/data-netlify="true"/.test(html) && /name="form-name" value="contact"/.test(html), 'the contact form is a Netlify form');
 ok(!/@gmail\.com/i.test(html), 'no personal email address on the page');

@@ -19,6 +19,6 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
 - **Tests**: `node tests/test-site.mjs` (needs playwright) — no sideways scroll on a phone, every # link has a
   target, 16px form fields, the Netlify form, no personal email. CI: `.github/workflows/site-tests.yml`.
 - **Netlify**: project `uriahlyford` (id 491fb924-325f-4311-a471-6b6e30dab718), Forms on; first deployed Dec 1 2026 from
-  a `git archive` of main (the netlify-mcp deploy, run inside `uriahlyford/`). The domain uriahlyford.com is added in
-  Netlify → Domain management, with DNS at the registrar.
+  a `git archive` of main (the netlify-mcp deploy, run inside `uriahlyford/`). The domain uriahlyford.com was bought on
+  Netlify (Netlify DNS) and attached to the site by Uriah on Dec 1 2026; www and http redirect to https://uriahlyford.com.
 - Deploy only when Uriah says so (the same rule as the rest of the repo).

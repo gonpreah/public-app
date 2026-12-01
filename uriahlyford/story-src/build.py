@@ -102,6 +102,7 @@ page = f'''<!doctype html>
     <p class="muted small">© <span id="yr">2026</span> Uriah Lyford · Cambodia</p>
   </div>
 </footer>
+<script src="/motion.js" defer></script>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>

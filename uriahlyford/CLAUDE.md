@@ -29,6 +29,12 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   blocks scripts, a browser gets the rest), his "Cambodia for Christ" emails (2006–09). Left out on purpose: the drug /
   steroid past, relapse and counselling details, the earlier marriage, donors and money asks, children's private details.
   Home: About has profiles of Uriah and Naomi, "Founded" has years, the old blog section is now a teaser for /story/.
+- **Scroll motion** (`public/motion.js`, Dec 2026, Uriah: "cool 3D scrolling effects … like I've seen all over social
+  media"): adds `html.motion`, then sections and cards swing up in 3D as they come in (`[data-reveal]` up/card/side, staggered
+  by `--d`), the hero photo tilts in 3D with scroll (and the mouse on desktop), photos zoom inside a clipping `.zw` frame,
+  the impact numbers count up, a progress bar runs along the top, and the story timeline's line draws (`--line`). Transforms
+  and opacity only, one rAF loop; nothing runs with reduced motion, and without the script nothing is hidden. Anything
+  above the fold is revealed even after a jump (year chips).
 - **Contact** is a Netlify Form (`name="contact"`, honeypot `company`, → `thanks.html`); no email address on the
   page. Turn on form notifications in Netlify to get the messages by email.
 - **Tests**: `node tests/test-site.mjs` (needs playwright) — no sideways scroll on a phone, every # link has a

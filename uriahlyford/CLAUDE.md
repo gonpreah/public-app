@@ -35,6 +35,10 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   the impact numbers count up, a progress bar runs along the top, and the story timeline's line draws (`--line`). Transforms
   and opacity only, one rAF loop; nothing runs with reduced motion, and without the script nothing is hidden. Anything
   above the fold is revealed even after a jump (year chips).
+- **No asks for now** (Uriah, Dec 2026: "dial back the teaching requests and financial support stuff … just be a chill dude
+  … using the site to give things away. We'll make the asks later"): the Support section (Give → linktr.ee/lyfordfamily), the
+  "Have me come teach" band and the invite / partner buttons are OUT (in git history before this change); don't add asks
+  back until he says. The email-updates link sits in the footer.
 - **Contact** is a Netlify Form (`name="contact"`, honeypot `company`, → `thanks.html`); no email address on the
   page. Turn on form notifications in Netlify to get the messages by email.
 - **Tests**: `node tests/test-site.mjs` (needs playwright) — no sideways scroll on a phone, every # link has a

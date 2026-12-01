@@ -267,3 +267,19 @@ html:has(.story-page) { scroll-padding-top: 130px; }
 .story-teasers a { display: flex; gap: 14px; padding: 12px 0; text-decoration: none; color: var(--head); font-weight: 600; }
 .story-teasers a:hover { color: var(--accent); }
 .story-teasers time { font: 800 1rem/1.6 var(--display); color: var(--accent); width: 3.2em; flex: none; }
+
+/* Scroll motion (motion.js adds html.motion; nothing is hidden without it) */
+.scroll-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 50; background: var(--spark); transform-origin: 0 50%; transform: scaleX(0); pointer-events: none; }
+.zw { overflow: hidden; display: block; }
+.zw > img { will-change: transform; }
+html.motion main { overflow-x: clip; }
+html.motion .portrait { will-change: transform; transform-style: preserve-3d; }
+html.motion [data-reveal] { opacity: 0; transition: opacity .8s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0ms); }
+html.motion [data-reveal="up"] { transform: translateY(36px); }
+html.motion [data-reveal="card"] { transform: perspective(900px) translateY(60px) rotateX(18deg) scale(.96); transform-origin: 50% 100%; }
+html.motion [data-reveal="side"] { transform: perspective(900px) translateX(48px) rotateY(-10deg); transform-origin: 0 50%; }
+html.motion [data-reveal].in { opacity: 1; transform: none; }
+/* the story line draws as you scroll */
+html.motion .timeline::before { content: ""; position: absolute; left: 21px; top: 0; bottom: 0; width: 3px; background: var(--spark); transform-origin: 50% 0; transform: scaleY(var(--line, 0)); z-index: 1; border-radius: 3px; }
+@media (max-width: 600px) { html.motion .timeline::before { left: 13px; } }
+@media (prefers-reduced-motion: reduce) { .scroll-bar { display: none; } }

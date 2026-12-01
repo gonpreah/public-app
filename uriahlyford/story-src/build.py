@@ -91,8 +91,8 @@ page = f'''<!doctype html>
   <section class="story-end">
     <div class="wrap narrow">
       <p class="hand">…and we're not done yet.</p>
-      <p class="lead">Want to be part of the next chapter? We'd love to have you praying, giving, or coming out to see it.</p>
-      <p class="row" style="justify-content:center"><a class="btn primary" href="/#support">Partner with us</a><a class="btn ghost" href="/#contact">Say hi</a></p>
+      <p class="lead">Thanks for reading. Everything we teach is free to take and use.</p>
+      <p class="row" style="justify-content:center"><a class="btn primary" href="/#teaching">Grab the teachings</a><a class="btn ghost" href="/#contact">Say hi</a></p>
     </div>
   </section>
 </main>
@@ -102,6 +102,7 @@ page = f'''<!doctype html>
     <p class="muted small">© <span id="yr">2026</span> Uriah Lyford · Cambodia</p>
   </div>
 </footer>
+<script src="/motion.js" defer></script>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>

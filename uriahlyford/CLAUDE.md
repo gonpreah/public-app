@@ -36,6 +36,9 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   and opacity only, one rAF loop; nothing runs with reduced motion, and without the script nothing is hidden. Anything
   above the fold is revealed even after a jump (year chips). Made stronger the same day ("make the effects stronger"):
   deeper tilts, longer travel, a blur-to-sharp reveal, more photo zoom, and big headings that drift sideways.
+- **Layout pass** (Dec 2026, Uriah: "improve the layout and appearance"): a facts strip under the hero, profiles in their own
+  wide row, cover slides on all three teaching cards (equal height, buttons pinned to the bottom), the menu stays on phones
+  as a row that scrolls sideways, numbers two across on phones, soft shadows. The header button says "Say hi".
 - **No asks for now** (Uriah, Dec 2026: "dial back the teaching requests and financial support stuff … just be a chill dude
   … using the site to give things away. We'll make the asks later"): the Support section (Give → linktr.ee/lyfordfamily), the
   "Have me come teach" band and the invite / partner buttons are OUT (in git history before this change); don't add asks

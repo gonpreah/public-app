@@ -9,8 +9,9 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   the spark), as in brand-from-the-heart/public/app.css. Light and dark follow the phone.
 - **Words** in Uriah's voice (the my-writing-style skill): warm, plain, no corporate phrasing. Only facts we know;
   what we don't is an HTML `<!-- TODO -->` comment, never made up.
-- **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Stories (three people, then the impact numbers on Ink), Teaching (Called, Lordship, invite), Tools (GonPreah, Lordship, Brand From
-  the Heart), Support (Give → linktr.ee/lyfordfamily, Pray → the Mailchimp email-updates archive, Come → the form), Writing (the old weebly blog), Contact; the YWAM Poipet video under Founded; Facebook, Instagram, TikTok in the footer
+- **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Stories (three people, then the impact numbers on Ink), Teaching — "three teachings, free to use" (Uriah, Dec 2026: "give away my teachings"): Called + the GonPreah app +
+  the slides as a PDF (`public/teachings/called-slides.pdf`, made from public/slides/called, no speaker notes), Lordship + its
+  app in church mode (`?church`, no code), Brand From the Heart + its app; their slides wait on Uriah (TODOs); then the invite, Support (Give → linktr.ee/lyfordfamily, Pray → the Mailchimp email-updates archive, Come → the form), Writing (the old weebly blog), Contact; the YWAM Poipet video under Founded; Facebook, Instagram, TikTok in the footer
   (from linktr.ee/lyfordfamily — WhatsApp left off: it shows his phone number).
 - **Photos** (`public/img/`): from Uriah's Google Drive (Dec 2026), resized to ≤1600px; `og.jpg` is the 1200×630 share picture.
   Stories (Srey Leak, Chanya, Tinh — his "Ding" folder) are on the page with Uriah's OK (Dec 2026); captions written

@@ -195,3 +195,23 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 .social { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .social a { font-weight: 700; text-decoration: none; }
 .social a:hover { text-decoration: underline; }
+
+/* three teachings, each with its app */
+.teachings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; align-items: start; }
+@media (max-width: 980px) { .teachings { grid-template-columns: 1fr; } }
+.teach { background: var(--card); border: 2px solid var(--line); border-radius: var(--r); padding: 24px; display: flex; flex-direction: column; gap: 4px; }
+.teach h3 { margin-top: 0; }
+.teach p { margin-bottom: .6em; }
+.teach-cover { display: block; width: calc(100% + 48px); margin: -24px -24px 16px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px 12px 0 0; }
+.teach .days, .teach .ticks { margin-bottom: 12px; }
+.app-line { background: var(--band); border-radius: 10px; padding: 12px 14px; font-size: .98rem; }
+.teach .row { margin-top: 6px; }
+.teach .btn { flex: 1 1 auto; }
+.invite-band { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; margin-top: 24px; background: var(--ink-0); color: var(--paper-2);
+  border-radius: var(--r); padding: 20px; }
+.invite-band img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.invite-band h3 { color: var(--paper); margin-top: 0; }
+.invite-band .btn.primary { background: var(--marigold); color: var(--ink-0); }
+@media (max-width: 640px) { .invite-band { grid-template-columns: 1fr; } }
+.teach-cover { max-width: none; }
+.teach .tag { align-self: flex-start; }

@@ -9,7 +9,7 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   the spark), as in brand-from-the-heart/public/app.css. Light and dark follow the phone.
 - **Words** in Uriah's voice (the my-writing-style skill): warm, plain, no corporate phrasing. Only facts we know;
   what we don't is an HTML `<!-- TODO -->` comment, never made up.
-- **Sections**: hero, About (the Lyfords), Teaching (Called, Lordship, invite), Tools (GonPreah, Lordship, Brand From
+- **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Teaching (Called, Lordship, invite), Tools (GonPreah, Lordship, Brand From
   the Heart), Support (give / pray / come), Writing (the old weebly blog), Contact.
 - **Contact** is a Netlify Form (`name="contact"`, honeypot `company`, → `thanks.html`); no email address on the
   page. Turn on form notifications in Netlify to get the messages by email.

@@ -119,6 +119,11 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 .way b { font: 800 1.5rem/1 var(--display); color: var(--head); letter-spacing: -0.02em; }
 .way span { color: var(--muted); text-align: right; }
 
+.founded-h { margin-top: 48px; }
+.founded { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.founded .way { flex-direction: column; align-items: flex-start; gap: 8px; }
+.founded .way span { text-align: left; color: var(--accent); font-weight: 700; }
+
 /* form */
 .form { display: grid; gap: 14px; background: var(--card); border: 2px solid var(--line); border-radius: var(--r); padding: 24px; }
 .form label { display: grid; gap: 6px; font-weight: 700; color: var(--head); font-size: .96rem; }

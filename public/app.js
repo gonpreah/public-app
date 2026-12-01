@@ -583,7 +583,7 @@ function personRowHtml(p, extra){
     '<div class="pmeta">@'+esc(p.username)+(bits.length?' · '+esc(bits.join(' · ')):'')+'</div></span>'+(extra||'<span class="chev">›</span>')+'</button>';
 }
 /* Joining: a link to this app as it is being used right now, with the team's code. */
-function joinLink_(code){ return (location.origin && /^https?:/.test(location.origin) ? location.origin : 'https://gonpreah-app.netlify.app')+'/?join='+code; }
+function joinLink_(code){ return (location.origin && /^https?:/.test(location.origin) ? location.origin : 'https://godscall.netlify.app')+'/?join='+code; }
 /* A big QR code of the join link, for a classroom's projector (qrcode.js, MIT, loads when asked for). */
 function qrHtml_(link, code){
   if(!needJs_('qrcode.js','qrcode')) return loadingHtml_();

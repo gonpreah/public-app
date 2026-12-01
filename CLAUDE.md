@@ -176,6 +176,12 @@ string must have Khmer; check before shipping a new screen. Have a native speake
 km-app.js, the privacy promises first.
 
 ## Deploy
+**Where it lives**: the Netlify site (id 6b1075ff-…) was renamed **godscall** (Dec 2026), so the app is
+at **https://godscall.netlify.app**; gonpreah-app.netlify.app is gone (Netlify's "Not Found"). The Telegram
+bot follows the site's address (`siteOrigin_` reads Netlify's `URL`, set at deploy): after a rename,
+deploy once, then any "Sign in with Telegram" re-points the webhook and the chat button (`tgHook_`).
+A Home Screen app saved from the old address must be added again from the new one, and its sign-in
+doesn't carry over (each address keeps its own).
 **Merge and deploy only when Uriah says so** ("Push"; Nov 2026: "don't keep pushing the Netlify build
 up … I'll push one at a time so it's not using up my Netlify pushes"): work on a branch, open a pull
 request, let CI pass, and tell him it's ready. **Netlify isn't linked to GitHub** — merging to `main`

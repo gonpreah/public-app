@@ -85,6 +85,11 @@ Not part of GonPreah: Uriah & Naomi's 5-day DTS teaching "Lordship: All In, Full
 Vite, its own Netlify site (base directory `lordship`), Blobs store ("lordship"), env vars (`LS_*`), tests and CI
 (`.github/workflows/lordship-tests.yml`). GonPreah's rules above don't apply to it. See lordship/CLAUDE.md.
 
+## uriahlyford.com (`uriahlyford/`) — a separate site
+Not part of GonPreah: Uriah's personal site (Dec 2026), a static page with its own Netlify site (base directory
+`uriahlyford`), tests and CI (`.github/workflows/site-tests.yml`). GonPreah's rules above don't apply to it.
+See uriahlyford/CLAUDE.md.
+
 ## Accounts
 A **username and password** (`registerPassword` / `loginPassword`; Nov 2026, Uriah: "a basic
 login besides Google") or Google sign-in (`loginGoogle` / `register`), then a username (unique,

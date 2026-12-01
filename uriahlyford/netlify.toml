@@ -1,0 +1,10 @@
+# uriahlyford.com — its own Netlify site, a plain static site (no build).
+# In Netlify: "Add new site" → Base directory: uriahlyford. Then add the domain uriahlyford.com.
+[build]
+  publish = "public"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

@@ -1,0 +1,21 @@
+name: uriahlyford.com tests
+on:
+  pull_request:
+    paths: ['uriahlyford/**', '.github/workflows/site-tests.yml']
+  push:
+    branches: [main]
+    paths: ['uriahlyford/**']
+jobs:
+  test:
+    name: site tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: uriahlyford
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: node tests/test-site.mjs

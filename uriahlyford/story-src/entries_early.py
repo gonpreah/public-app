@@ -63,7 +63,7 @@ EARLY = [
  dict(id="naomi-early", date="2003–2018", year=2003, by="Naomi", track="naomi",
   title="Meanwhile, Naomi…",
   summary="Naomi's own fifteen years before we met: Chad, Malaysia and Myanmar, starting schools everywhere she went.",
-  body=["Naomi was born and raised on Oahu, where her dad pastored a church in Aiea. She did her DTS in 2003, studied at Life Pacific University, and has more or less been in missions ever since.",
+  body=["Naomi was born and raised on Oahu, where her dad pastored a church in Aiea. She did her DTS in 2003, studied at Life Pacific University (and later earned her Master of Arts in Strategic Leadership through LPU's Singapore program), and has more or less been in missions ever since.",
    "Chad, Africa (five years): she lived on a YWAM base in a village in the south, led her first DTS outreach there in 2008, ran a girls' Bible study and a kids' club, and helped lead the base. In 2011, after a French course in France, she went back to N'Djamena to start an elementary school and a teacher training center. One of her favorite lines from those years: “Even when you're just the village crazy, God can still use you.”",
    "Malaysia (two years): she started a school for Burmese refugees and was recognized by the UN for it.",
    "Myanmar (about five years): as a Foursquare missionary in Kalaw she built a school and a teacher training center, trained teachers to start more schools, coordinated DTS outreach teams across the country, and served on YWAM's national leadership team there. In 2025 Life Pacific University named her its “Beyond Borders” Alumnus of the Year."]),

@@ -9,10 +9,11 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   the spark), as in brand-from-the-heart/public/app.css. Light and dark follow the phone.
 - **Words** in Uriah's voice (the my-writing-style skill): warm, plain, no corporate phrasing. Only facts we know;
   what we don't is an HTML `<!-- TODO -->` comment, never made up.
-- **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Teaching (Called, Lordship, invite), Tools (GonPreah, Lordship, Brand From
+- **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Stories (three people, then the impact numbers on Ink), Teaching (Called, Lordship, invite), Tools (GonPreah, Lordship, Brand From
   the Heart), Support (give / pray / come), Writing (the old weebly blog), Contact.
 - **Photos** (`public/img/`): from Uriah's Google Drive (Dec 2026), resized to ≤1600px; `og.jpg` is the 1200×630 share picture.
-  Only Uriah, his family, the campuses and public events: no student stories without asking.
+  Stories (Srey Leak, Chanya, Tinh — his "Ding" folder) are on the page with Uriah's OK (Dec 2026); captions written
+  from the photos, a TODO asks him to rewrite them. Impact numbers from his "impact_*" slides.
 - **Contact** is a Netlify Form (`name="contact"`, honeypot `company`, → `thanks.html`); no email address on the
   page. Turn on form notifications in Netlify to get the messages by email.
 - **Tests**: `node tests/test-site.mjs` (needs playwright) — no sideways scroll on a phone, every # link has a

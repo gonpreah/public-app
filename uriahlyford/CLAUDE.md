@@ -12,7 +12,10 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
 - **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Stories (three people, then the impact numbers on Ink), Teaching — "three teachings, free to use" (Uriah, Dec 2026: "give away my teachings"): Called + the GonPreah app +
   the slides as a PDF (`public/teachings/called-slides.pdf`, made from public/slides/called, no speaker notes), Lordship + its
   app in church mode (`?church`, no code) + `public/teachings/lordship-slides.pdf` (178 slides drawn from his "Lordship Week –
-  Full Deck" Slides artifact with Playwright, speaker notes left out), Brand From the Heart + its app (its deck waits on Uriah); then the invite, Support (Give → linktr.ee/lyfordfamily, Pray → the Mailchimp email-updates archive, Come → the form), Writing (the old weebly blog), Contact; the YWAM Poipet video under Founded; Facebook, Instagram, TikTok in the footer
+  Full Deck" Slides artifact with Playwright, speaker notes left out), Brand From the Heart + its app +
+  `public/teachings/brand-from-the-heart-slides.pdf` (Uriah: "merge them into one": his Slides artifacts "Uriah's Brand — What It Is
+  & Why", "Claude for content creators · 3-Day Teaching" and "SMS · Create, Don't Just Capture", 60 slides, no notes; the
+  creators deck keeps its [bracket] placeholders); then the invite, Support (Give → linktr.ee/lyfordfamily, Pray → the Mailchimp email-updates archive, Come → the form), Writing (the old weebly blog), Contact; the YWAM Poipet video under Founded; Facebook, Instagram, TikTok in the footer
   (from linktr.ee/lyfordfamily — WhatsApp left off: it shows his phone number).
 - **Photos** (`public/img/`): from Uriah's Google Drive (Dec 2026), resized to ≤1600px; `og.jpg` is the 1200×630 share picture.
   Stories (Srey Leak, Chanya, Tinh — his "Ding" folder) are on the page with Uriah's OK (Dec 2026); captions written

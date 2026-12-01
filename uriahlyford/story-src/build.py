@@ -66,7 +66,7 @@ page = f'''<!doctype html>
       <a href="/#stories">Stories</a>
       <a href="/#teaching">Teaching</a>
       <a href="/story/">Our story</a>
-      <a class="btn primary small" href="/#contact">Get in touch</a>
+      <a class="btn primary small" href="/#contact">Say hi</a>
     </nav>
   </div>
 </header>

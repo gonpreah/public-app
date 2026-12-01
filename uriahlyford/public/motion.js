@@ -9,7 +9,7 @@
   // 1. Mark what should reveal, with a stagger inside groups.
   const groups = ['.cards', '.teachings', '.founded', '.people', '.stats', '.stat-row', '.ways', '.profiles', '.story-stats', '.story-teasers'];
   groups.forEach(sel => document.querySelectorAll(sel).forEach(g => {
-    [...g.children].forEach((c, i) => { c.setAttribute('data-reveal', 'card'); c.style.setProperty('--d', (i % 6) * 90 + 'ms'); });
+    [...g.children].forEach((c, i) => { c.setAttribute('data-reveal', 'card'); c.style.setProperty('--d', (i % 6) * 130 + 'ms'); });
   }));
   document.querySelectorAll('section h2, section .eyebrow, section .lead, .prose > p, .invite-band, .ent, .numbers-h, .yr-h, .founded-h, .video, .form')
     .forEach(el => { if (!el.hasAttribute('data-reveal')) el.setAttribute('data-reveal', el.classList.contains('ent') ? 'side' : 'up'); });
@@ -45,6 +45,7 @@
     img.style.margin = '0'; img.before(w); w.appendChild(img);
   });
   const timeline = document.querySelector('.timeline');
+  const drift = [...document.querySelectorAll('section h2, .yr-h')];
   let ticking = false, mx = 0, my = 0;
 
   function frame() {
@@ -56,13 +57,18 @@
     bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
     if (portrait) {
       const p = Math.min(1, y / (vh * 0.9));
-      portrait.style.transform = `perspective(1000px) rotateY(${(-14 * p + mx * 8).toFixed(2)}deg) rotateX(${(8 * p - my * 6).toFixed(2)}deg) translateY(${(p * 60).toFixed(1)}px) scale(${(1 - p * 0.08).toFixed(3)})`;
+      portrait.style.transform = `perspective(800px) rotateY(${(-32 * p + mx * 14).toFixed(2)}deg) rotateX(${(16 * p - my * 10).toFixed(2)}deg) translateY(${(p * 130).toFixed(1)}px) scale(${(1 - p * 0.16).toFixed(3)})`;
     }
-    if (heroText) { const p = Math.min(1, y / vh); heroText.style.transform = `translateY(${(p * -50).toFixed(1)}px)`; heroText.style.opacity = (1 - p * 0.9).toFixed(3); }
+    if (heroText) { const p = Math.min(1, y / vh); heroText.style.transform = `translateY(${(p * -120).toFixed(1)}px) scale(${(1 - p * 0.08).toFixed(3)})`; heroText.style.opacity = (1 - p * 0.9).toFixed(3); }
     for (const img of banners) {
       const r = img.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) continue;
       const p = (r.top + r.height / 2 - vh / 2) / vh; // -1 .. 1 around the middle of the screen
-      img.style.transform = `scale(${(1.08 + Math.abs(p) * 0.06).toFixed(3)}) translateY(${(p * 24).toFixed(1)}px)`;
+      img.style.transform = `scale(${(1.14 + Math.abs(p) * 0.16).toFixed(3)}) translateY(${(p * 56).toFixed(1)}px)`;
+    }
+    for (const h of drift) {
+      const r = h.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) continue;
+      const p = (r.top + r.height / 2 - vh / 2) / vh;
+      h.style.translate = `${(p * 60).toFixed(1)}px 0`;
     }
     if (timeline) {
       const r = timeline.getBoundingClientRect();

@@ -30,6 +30,7 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-t
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.6 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
 ::selection { background: var(--marigold); color: var(--ink-0); }
 h1, h2, h3 { font-family: var(--display); color: var(--head); letter-spacing: -0.025em; line-height: 1.04; margin: .3em 0 .35em; text-wrap: balance; }
 h1 { font-size: clamp(2.4rem, 6.4vw, 4.4rem); font-weight: 900; }
@@ -121,8 +122,8 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 
 .founded-h { margin-top: 48px; }
 .founded { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
-.founded .way { flex-direction: column; align-items: flex-start; gap: 8px; }
-.founded .way span { text-align: left; color: var(--accent); font-weight: 700; }
+
+
 
 /* form */
 .form { display: grid; gap: 14px; background: var(--card); border: 2px solid var(--line); border-radius: var(--r); padding: 24px; }
@@ -143,3 +144,17 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 .hero-in > * { animation: rise 700ms var(--ease) both; }
 .hero-in > *:nth-child(2) { animation-delay: 120ms; }
 @media (prefers-reduced-motion: reduce) { .hero-in > *, .hero-spark { animation: none; } }
+
+/* photos */
+.photo, .banner { display: block; width: 100%; border-radius: 20px; object-fit: cover; }
+.two .photo { margin-top: 20px; aspect-ratio: 4 / 5; max-width: 420px; }
+.banner { aspect-ratio: 16 / 7; margin: 24px 0 32px; object-position: 50% 40%; }
+@media (max-width: 600px) { .banner { aspect-ratio: 4 / 3; } }
+.card-img { display: block; width: calc(100% + 48px); margin: -24px -24px 20px; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px 12px 0 0; }
+.found { display: flex; flex-direction: column; gap: 6px; background: var(--card); border-radius: var(--r); overflow: hidden; text-decoration: none; color: var(--ink);
+  border: 2px solid var(--line); transition: border-color var(--quick), transform var(--quick); padding-bottom: 18px; }
+.found:hover { border-color: var(--accent); transform: translateY(-3px); }
+.found img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 10px; }
+.found img.seal { object-fit: contain; background: #000; padding: 14px; }
+.found b { font: 800 1.4rem/1.1 var(--display); color: var(--head); letter-spacing: -0.02em; padding: 0 20px; }
+.found span { color: var(--accent); font-weight: 700; padding: 0 20px; }

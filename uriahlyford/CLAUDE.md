@@ -10,7 +10,8 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
 - **Words** in Uriah's voice (the my-writing-style skill): warm, plain, no corporate phrasing. Only facts we know;
   what we don't is an HTML `<!-- TODO -->` comment, never made up.
 - **Sections**: hero, About (the Lyfords, then "Founded": YWAM Poipet, YWAM Siem Reap, Gon Preah — linked), Stories (three people, then the impact numbers on Ink), Teaching (Called, Lordship, invite), Tools (GonPreah, Lordship, Brand From
-  the Heart), Support (give / pray / come), Writing (the old weebly blog), Contact.
+  the Heart), Support (Give → linktr.ee/lyfordfamily, Pray → the Mailchimp email-updates archive, Come → the form), Writing (the old weebly blog), Contact; the YWAM Poipet video under Founded; Facebook, Instagram, TikTok in the footer
+  (from linktr.ee/lyfordfamily — WhatsApp left off: it shows his phone number).
 - **Photos** (`public/img/`): from Uriah's Google Drive (Dec 2026), resized to ≤1600px; `og.jpg` is the 1200×630 share picture.
   Stories (Srey Leak, Chanya, Tinh — his "Ding" folder) are on the page with Uriah's OK (Dec 2026); captions written
   from the photos, a TODO asks him to rewrite them. Impact numbers from his "impact_*" slides.
@@ -18,4 +19,7 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   page. Turn on form notifications in Netlify to get the messages by email.
 - **Tests**: `node tests/test-site.mjs` (needs playwright) — no sideways scroll on a phone, every # link has a
   target, 16px form fields, the Netlify form, no personal email. CI: `.github/workflows/site-tests.yml`.
+- **Netlify**: project `uriahlyford` (id 491fb924-325f-4311-a471-6b6e30dab718), Forms on; first deployed Dec 1 2026 from
+  a `git archive` of main (the netlify-mcp deploy, run inside `uriahlyford/`). The domain uriahlyford.com was bought on
+  Netlify (Netlify DNS) and attached to the site by Uriah on Dec 1 2026; www and http redirect to https://uriahlyford.com.
 - Deploy only when Uriah says so (the same rule as the rest of the repo).

@@ -187,3 +187,11 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 .person p { margin: 0 4px; font-size: 1rem; }
 .numbers-h { color: var(--paper); margin-top: 56px; }
 .impact .stats { margin-top: 16px; }
+
+/* the Poipet video link, social links */
+.video { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; font-weight: 700; text-decoration: none; color: var(--head); }
+.video .play { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: var(--brand-ink); font-size: .85rem; padding-left: 3px; }
+.video:hover { color: var(--accent); }
+.social { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.social a { font-weight: 700; text-decoration: none; }
+.social a:hover { text-decoration: underline; }

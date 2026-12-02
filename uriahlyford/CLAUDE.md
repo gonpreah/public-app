@@ -36,6 +36,10 @@ GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and s
   and opacity only, one rAF loop; nothing runs with reduced motion, and without the script nothing is hidden. Anything
   above the fold is revealed even after a jump (year chips). Made stronger the same day ("make the effects stronger"):
   deeper tilts, longer travel, a blur-to-sharp reveal, more photo zoom, and big headings that drift sideways.
+- **Loading safely** (Dec 2 2026, Uriah: "it's not loading" — fine in Chrome here; real iPhone Safari can't be run in
+  this environment): Google Fonts no longer block the page (`media="print"` + onload swap, system fonts show first);
+  motion.js bails out on any error and reveals everything on screen 1.2 s after load; the blur on reveals is gone (heavy
+  on iPhones). Keep these: nothing may wait on a third party or on an effect to become visible.
 - **Layout pass** (Dec 2026, Uriah: "improve the layout and appearance"): a facts strip under the hero, profiles in their own
   wide row, cover slides on all three teaching cards (equal height, buttons pinned to the bottom), the menu stays on phones
   as a row that scrolls sideways, numbers two across on phones, soft shadows. The header button says "Say hi".

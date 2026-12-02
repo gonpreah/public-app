@@ -4,7 +4,13 @@
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const root = document.documentElement;
+  // Safety net: whatever happens, nothing may stay hidden.
+  const showAll = () => document.querySelectorAll('[data-reveal]:not(.in)').forEach(el => el.classList.add('in'));
+  const bail = () => { root.classList.remove('motion'); showAll(); };
+  if (!('IntersectionObserver' in window) || !window.CSS || !CSS.supports('transform', 'perspective(1px)')) return;
+  addEventListener('error', bail);
   root.classList.add('motion');
+  try {
 
   // 1. Mark what should reveal, with a stagger inside groups.
   const groups = ['.cards', '.teachings', '.founded', '.people', '.stats', '.stat-row', '.ways', '.profiles', '.story-stats', '.story-teasers'];
@@ -83,4 +89,10 @@
     addEventListener('mousemove', e => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; ask(); }, { passive: true });
   }
   frame();
+  // if the reveals haven't started working shortly after load, show what's on screen (and everything, later)
+  const onScreen = () => document.querySelectorAll('[data-reveal]:not(.in)').forEach(el => { if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); });
+  setTimeout(onScreen, 1200);
+  addEventListener('pageshow', onScreen);
+  addEventListener('load', () => setTimeout(onScreen, 300));
+  } catch (e) { bail(); }
 })();

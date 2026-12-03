@@ -228,31 +228,37 @@ page('/skills/', 'Skills · how you\'ll do it · Uriah Lyford',
 BIG_SPARK = SPARK.replace('class="spark" width="22" height="22"', 'class="hero-spark" width="116" height="116"')
 page('/', 'Uriah Lyford · Identity, purpose, skills',
      'Free tools and teachings to help you know who you are in Christ, find what God made you for, and get equipped to do it. From the Lyford family in Cambodia.',
-     f'''  <section class="hero">
+     f'''  <section class="hero hi">
     <div class="wrap hero-in">
       <div>
-        <p class="eyebrow">Uriah Lyford · Cambodia</p>
-        <h1>Know who you are. Find what you\'re made for. Get equipped to do it.</h1>
-        <p class="lead">A good father helps his kids understand who they are, find their purpose, and learn the skills to live it. That\'s how God fathers us. I\'m Uriah, a missionary in Cambodia with my wife Naomi and our two girls, and this site is my toolbox for that journey: free tests, a life plan, a growth plan and the teachings I give.</p>
-        <p class="hand">Free. No sign-up. Yours to use.</p>
+        <p class="hand hi-hand">Hey friend <span class="wave" aria-hidden="true">👋</span></p>
+        <h1>I\'m Uriah.</h1>
+        <p class="hi-sub">I help young people know who they are, find what they\'re made for, and get equipped to do it.</p>
+        <p class="lead">I\'m a missionary in Cambodia with my wife Naomi and our girls, Abi &amp; Cc. A good father helps his kids understand who they are, find their purpose, and learn the skills to live it. That\'s how God fathers us, and this site is our toolbox for that journey. Everything here is free.</p>
         <div class="row">
-          <a class="btn primary" href="/identity/">Start with identity</a>
-          <a class="btn ghost" href="#teaching">See the teachings</a>
+          <a class="btn primary" href="/identity/">Start here: who am I?</a>
+          <a class="btn ghost" href="#about">Meet the family</a>
         </div>
+        <ul class="hi-chips" aria-label="What\'s here">
+          <li>🧭 3 free tests</li><li>✍️ A life plan</li><li>🌱 A growth plan</li><li>🎓 3 teachings</li>
+        </ul>
       </div>
-      <figure class="portrait">
-        <img src="/img/uriah-speaking.jpg" width="640" height="960" alt="Uriah laughing on stage with a microphone, Khmer words on the screen behind him">
+      <figure class="hi-photos">
+        <img class="hi-main" src="/img/family.jpg" width="900" height="1350" alt="Uriah, Naomi and their two girls smiling on a tree-lined path">
+        <img class="hi-small" src="/img/uriah-speaking.jpg" width="640" height="960" alt="Uriah laughing on stage with a microphone">
         {BIG_SPARK}
+        <figcaption class="hand">Uriah, Naomi, Abi &amp; Cc</figcaption>
       </figure>
     </div>
   </section>
 
   <section id="path" class="band">
     <div class="wrap">
-      <p class="eyebrow">Three steps, in this order</p>
-      <h2>Start where a father starts</h2>
+      <p class="eyebrow">Start here</p>
+      <h2>Three steps, in this order</h2>
+      <p class="lead measure">Most of us try it backwards: skills first, then a purpose, and we hope an identity shows up somewhere along the way. A father starts with who you are.</p>
       <div class="pillars">
-        <a class="pillar" href="/identity/" data-reveal="card">
+        <a class="pillar tint-blue" href="/identity/" data-reveal="card">
           <p class="pillar-n">1</p>
           <h3>Identity</h3>
           <p class="pillar-q">Who am I?</p>
@@ -264,7 +270,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
           </ul>
           <span class="more">Begin here →</span>
         </a>
-        <a class="pillar" href="/purpose/" data-reveal="card" style="--d:100ms">
+        <a class="pillar tint-gold" href="/purpose/" data-reveal="card" style="--d:100ms">
           <p class="pillar-n">2</p>
           <h3>Purpose</h3>
           <p class="pillar-q">What am I made for?</p>
@@ -275,7 +281,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
           </ul>
           <span class="more">Find your purpose →</span>
         </a>
-        <a class="pillar" href="/skills/" data-reveal="card" style="--d:200ms">
+        <a class="pillar tint-green" href="/skills/" data-reveal="card" style="--d:200ms">
           <p class="pillar-n">3</p>
           <h3>Skills</h3>
           <p class="pillar-q">How do I get there?</p>
@@ -290,7 +296,24 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
     </div>
   </section>
 
-  <section id="teaching">
+  <section id="explore">
+    <div class="wrap">
+      <p class="eyebrow">Explore</p>
+      <h2>Pick what you need today</h2>
+      <div class="explore">
+        <a class="ex tint-blue" href="/identity/type/"><span class="ex-i" aria-hidden="true">🧭</span><b>Personality type</b><small>40 questions · 8 min</small></a>
+        <a class="ex tint-gold" href="/identity/strengths/"><span class="ex-i" aria-hidden="true">💪</span><b>Top five strengths</b><small>102 choices · 15 min</small></a>
+        <a class="ex tint-pink" href="/identity/gifts/"><span class="ex-i" aria-hidden="true">🎁</span><b>Five-fold gifts</b><small>30 questions · 6 min</small></a>
+        <a class="ex tint-green" href="/purpose/wheel/"><span class="ex-i" aria-hidden="true">🎡</span><b>Wheel of Life</b><small>Where am I now?</small></a>
+        <a class="ex tint-gold" href="/purpose/plan/"><span class="ex-i" aria-hidden="true">✍️</span><b>Write a life plan</b><small>Speak or type · English or Khmer</small></a>
+        <a class="ex tint-green" href="/skills/"><span class="ex-i" aria-hidden="true">🌱</span><b>My growth plan</b><small>A DTS, free courses, books</small></a>
+        <a class="ex tint-blue" href="#teaching"><span class="ex-i" aria-hidden="true">🎓</span><b>Free teachings</b><small>Slides and apps to use</small></a>
+        <a class="ex tint-pink" href="/story/"><span class="ex-i" aria-hidden="true">📖</span><b>Our story</b><small>2003 to now, year by year</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="teaching" class="band">
     <div class="wrap">
       <p class="eyebrow">Teachings</p>
       <h2>Three teachings, free to use</h2>
@@ -352,12 +375,12 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
     </div>
   </section>
 
-  <section id="about" class="band">
+  <section id="about">
     <div class="wrap two">
       <div>
         <p class="eyebrow">Who we are</p>
-        <h2>The Lyfords</h2>
-        <img class="photo" src="/img/family.jpg" width="900" height="1350" loading="lazy" alt="Uriah, Naomi and their two girls smiling on a tree-lined path">
+        <h2>Hi, we\'re the Lyfords</h2>
+        <img class="photo" src="/img/teaching-class.jpg" width="800" height="747" loading="lazy" alt="Uriah and Naomi teaching a small class of students around a table">
       </div>
       <div class="prose">
         <p>We\'re Uriah, Naomi, Abi &amp; Cc: a family, and missionaries with YWAM in Cambodia. Naomi and I both did our DTS back in 2003, and we\'ve each been around missions for about twenty years since. We spent fifteen of those on opposite sides of the world and finally found each other in 2018.</p>
@@ -415,26 +438,22 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
     </div>
   </section>
 
-  <section id="writing">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Our story</p>
-        <h2>Twenty-three years, year by year</h2>
+  <section id="writing" class="band">
+    <div class="wrap">
+      <p class="eyebrow">Our story</p>
+      <h2>Twenty-three years, year by year</h2>
+      <p class="lead measure">From a kid from Washougal doing a DTS in 2003, to walking away, to coming back, to meeting Naomi and raising two girls in Cambodia. All our old blog posts and newsletters in one timeline, the hard years included.</p>
+      <div class="posts">
+        <a class="post tint-blue" href="/story/#2008-elim"><time>2008</time><b>The school I\'d dreamed about for three years</b><span>Read →</span></a>
+        <a class="post tint-gold" href="/story/#2015-kona"><time>2015</time><b>Getting my head back in the game</b><span>Read →</span></a>
+        <a class="post tint-pink" href="/story/#2019-wedding"><time>2019</time><b>We got married in Myanmar</b><span>Read →</span></a>
+        <a class="post tint-green" href="/story/#2025-war"><time>2025</time><b>Love in the middle of war</b><span>Read →</span></a>
       </div>
-      <div class="prose">
-        <p>From a kid from Washougal doing a DTS in 2003, to walking away, to coming back, to meeting Naomi and raising two girls in Cambodia. We pulled all our old blog posts and newsletters into one timeline, the hard years included.</p>
-        <ul class="story-teasers">
-          <li><a href="/story/#2008-elim"><time>2008</time> The school I\'d dreamed about for three years</a></li>
-          <li><a href="/story/#2015-kona"><time>2015</time> Getting my head back in the game</a></li>
-          <li><a href="/story/#2019-wedding"><time>2019</time> We got married in Myanmar</a></li>
-          <li><a href="/story/#2025-war"><time>2025</time> Love in the middle of war</a></li>
-        </ul>
-        <p><a class="btn primary" href="/story/">Read our story</a></p>
-      </div>
+      <p><a class="btn primary" href="/story/">Read the whole story</a></p>
     </div>
   </section>
 
-  <section id="contact" class="band">
+  <section id="contact">
     <div class="wrap two">
       <div>
         <p class="eyebrow">Contact</p>

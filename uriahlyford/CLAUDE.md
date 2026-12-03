@@ -47,6 +47,13 @@ Only cards, photos and story entries fade up 18px (.45s, no 3D, no rotation); ph
 24px; no heading drift, no hero text fade, no mouse tilt. The progress bar, count-ups and the story line stay. Keep it
 this quiet: the "made stronger" note below is history.
 
+**Friendly home** (Dec 4, Uriah: "look at aliabdaal.com to get the similar layout and vibe but true to me and who I am and
+my family as well"): that site blocks automated browsers, so this was built from memory of its shape, not a copy — a warm
+first-person hello ("Hey friend 👋 I'm Uriah."), the FAMILY photo up front in a soft blob with Uriah speaking as a small
+round photo, chips for what's here, the three steps as soft colour cards (`.tint-blue/gold/green/pink`), an "Explore" grid
+of eight tiles, the teachings, "Hi, we're the Lyfords", the stories, and four story posts as cards. Same brand tokens and
+fonts; no email sign-up box (no asks). The "What am I made for?" wording is his.
+
 ## Earlier notes (some sections below have since changed: see above)
 - **Brand**: Uriah's tokens (Paper/Ink, Cobalt points, Marigold warms; Archivo, Hanken Grotesk, one Caveat line;
   the spark), as in brand-from-the-heart/public/app.css. Light and dark follow the phone.

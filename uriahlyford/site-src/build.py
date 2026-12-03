@@ -3,7 +3,7 @@
 Run: python3 uriahlyford/site-src/build.py   (then commit the output). The story page has its own build (story-src/)."""
 import os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public')
-FONTS = 'https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Hanken+Grotesk:wght@300..800&family=Caveat:wght@500..700&display=swap'
+FONTS = 'https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Hanken+Grotesk:wght@300..800&family=Caveat:wght@500..700&family=Kantumruy+Pro:wght@400..700&display=swap'
 SPARK = '<svg class="spark" width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><g stroke="currentColor" stroke-width="11" stroke-linecap="round"><line x1="50" y1="8" x2="50" y2="92"/><line x1="8" y1="50" x2="92" y2="50"/><line x1="20.3" y1="20.3" x2="79.7" y2="79.7"/><line x1="79.7" y1="20.3" x2="20.3" y2="79.7"/></g></svg>'
 NAV = [('identity', '/identity/', 'Identity'), ('purpose', '/purpose/', 'Purpose'), ('skills', '/skills/', 'Skills'), ('teaching', '/#teaching', 'Teachings'), ('story', '/story/', 'Our story')]
 
@@ -32,13 +32,14 @@ def page(path, title, desc, body, here='', scripts=(), cls=''):
 <link rel="stylesheet" href="{FONTS}" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="{FONTS}"></noscript>
 <link rel="stylesheet" href="/site.css">
+<script src="/i18n.js"></script>
 </head>
 <body{' class="%s"' % cls if cls else ''}>
 
 <header class="top">
   <div class="wrap top-in">
     <a class="brandmark" href="/" aria-label="Uriah Lyford, home">{SPARK}<span>Uriah Lyford</span></a>
-    <nav class="links" aria-label="Sections">{nav}<a class="btn primary small" href="/#contact">Say hi</a></nav>
+    <nav class="links" aria-label="Sections">{nav}<button type="button" class="lang-btn" data-lang-toggle data-noi18n>ខ្មែរ</button><a class="btn primary small" href="/#contact">Say hi</a></nav>
   </div>
 </header>
 
@@ -231,7 +232,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
      f'''  <section class="hero hi">
     <div class="wrap hero-in">
       <div>
-        <p class="hand hi-hand">Hey friend <span class="wave" aria-hidden="true">👋</span></p>
+        <p class="hand hi-hand"><span>Hey friend</span> <span class="wave" aria-hidden="true" data-noi18n>👋</span> <span class="kh hi-kh kh-only-en" lang="km" data-noi18n>សួស្តី!</span></p>
         <h1>I\'m Uriah.</h1>
         <p class="hi-sub">I help young people know who they are, find what they\'re made for, and get equipped to do it.</p>
         <p class="lead">I\'m a missionary in Cambodia with my wife Naomi and our girls, Abi &amp; Cc. A good father helps his kids understand who they are, find their purpose, and learn the skills to live it. That\'s how God fathers us, and this site is our toolbox for that journey. Everything here is free.</p>
@@ -261,6 +262,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
         <a class="pillar tint-blue" href="/identity/" data-reveal="card">
           <p class="pillar-n">1</p>
           <h3>Identity</h3>
+          <p class="kh-sub pillar-kh" lang="km" data-noi18n>អត្តសញ្ញាណ</p>
           <p class="pillar-q">Who am I?</p>
           <p>A child of God before anything else, designed on purpose and given gifts. A short teaching, then three tests.</p>
           <ul class="pillar-list">
@@ -273,6 +275,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
         <a class="pillar tint-gold" href="/purpose/" data-reveal="card" style="--d:100ms">
           <p class="pillar-n">2</p>
           <h3>Purpose</h3>
+          <p class="kh-sub pillar-kh" lang="km" data-noi18n>គោលបំណង</p>
           <p class="pillar-q">What am I made for?</p>
           <p>What breaks your heart, who he\'s sending you to, and what you\'re willing to lay down. Written or spoken, in English or Khmer.</p>
           <ul class="pillar-list">
@@ -284,6 +287,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
         <a class="pillar tint-green" href="/skills/" data-reveal="card" style="--d:200ms">
           <p class="pillar-n">3</p>
           <h3>Skills</h3>
+          <p class="kh-sub pillar-kh" lang="km" data-noi18n>ជំនាញ</p>
           <p class="pillar-q">How do I get there?</p>
           <p>A growth plan from what you chose: a DTS first, then free courses, books, and a 12-week internship in a box.</p>
           <ul class="pillar-list">
@@ -309,6 +313,16 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
         <a class="ex tint-green" href="/skills/"><span class="ex-i" aria-hidden="true">🌱</span><b>My growth plan</b><small>A DTS, free courses, books</small></a>
         <a class="ex tint-blue" href="#teaching"><span class="ex-i" aria-hidden="true">🎓</span><b>Free teachings</b><small>Slides and apps to use</small></a>
         <a class="ex tint-pink" href="/story/"><span class="ex-i" aria-hidden="true">📖</span><b>Our story</b><small>2003 to now, year by year</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="khmer" class="kh-band kh-only-en">
+    <div class="wrap kh-band-in">
+      <p class="kh kh-big" lang="km" data-noi18n>គេហទំព័រនេះនិយាយភាសាខ្មែរ</p>
+      <div>
+        <p class="lead"><b>This site speaks Khmer.</b> Cambodia is home for us, and Khmer is a beautiful language that deserves good tools. Every test, the life plan and the growth plan work in Khmer, and you can speak your life plan in Khmer too.</p>
+        <p><button type="button" class="btn primary" data-lang-toggle data-noi18n>ខ្មែរ</button></p>
       </div>
     </div>
   </section>

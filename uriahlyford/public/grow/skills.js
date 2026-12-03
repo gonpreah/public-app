@@ -42,6 +42,7 @@
     cook: { c: [['Cooking basics', yt('basic cooking skills'), 'YouTube'], ['Food safety', yt('food safety basics'), 'YouTube']], b: ['Salt, Fat, Acid, Heat'], p: 'Cook for ten people. Then do it again, better.' }
   };
 
+  window.GROW_CAT = CAT;
   var st = G.get('growth') || {}; st.spheres = st.spheres || []; st.roles = st.roles || []; st.done = st.done || {};
   var view = st.roles.length ? 'plan' : 'spheres';
   function keep() { G.set('growth', st); }

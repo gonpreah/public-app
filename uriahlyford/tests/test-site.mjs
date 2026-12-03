@@ -92,6 +92,32 @@ for (const [name, vp] of [['story-phone', { width: 390, height: 844 }], ['story-
   ok(errors.length === 0, `the tools run with no page errors ${errors.join(' | ')}`);
   await page.close();
 }
+// Khmer: the toggle switches the whole site, the tools still work, and switching back gives English
+{
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+  page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+  const errors = []; page.on('pageerror', e => errors.push(page.url() + ' ' + e));
+  const khmer = sel => page.evaluate(s => /[\u1780-\u17ff]/.test(document.querySelector(s).textContent), sel);
+  await page.goto(base + '/');
+  ok(await khmer('.hi-kh') && await khmer('#khmer'), 'the English home page carries some Khmer');
+  await page.click('.links [data-lang-toggle]'); await page.waitForFunction(() => /[\u1780-\u17ff]/.test(document.querySelector('h1').textContent));
+  ok(await khmer('.hi-sub') && await khmer('#path h2') && await khmer('.foot'), 'the toggle turns the home page Khmer');
+  const o = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  ok(o <= 0, `Khmer home: no sideways scroll (${o}px)`);
+  await page.goto(base + '/identity/gifts/'); await page.waitForFunction(() => window.UL_KM);
+  await page.click('[data-go=start]'); await page.waitForTimeout(300);
+  ok(await khmer('.q-text'), 'test questions are in Khmer');
+  for (let i = 0; i < 30; i++) { await page.click('.q-opt >> nth=' + ((i * 2 + 1) % 5)); await page.waitForTimeout(200); }
+  await page.waitForSelector('.g-result'); await page.waitForTimeout(300);
+  ok(await khmer('.g-result h2') && await khmer('.g-str'), 'test results are in Khmer');
+  await page.goto(base + '/purpose/plan/'); await page.waitForFunction(() => window.UL_KM); await page.click('[data-go=next]'); await page.waitForTimeout(300);
+  await page.fill('#tool textarea', 'My own English words');
+  ok(await khmer('.p-field label') && await page.inputValue('#tool textarea') === 'My own English words', 'the life plan asks in Khmer and leaves what people write alone');
+  await page.click('.links [data-lang-toggle]'); await page.waitForLoadState();
+  ok(await page.evaluate(() => document.documentElement.lang) === 'en' && !(await khmer('h1')), 'the toggle switches back to English');
+  ok(errors.length === 0, `Khmer runs with no page errors ${errors.join(' | ')}`);
+  await page.close();
+}
 const homeText = (await readFile(join(root, 'index.html'), 'utf8')).replace(/<[^>]+>/g, ' ');
 ok(!/\bI founded\b|between (us|the two of us)|3M\+/i.test(homeText) && /with a team/.test(homeText), 'home keeps the balance: who Uriah is, and that it was done with a team');
 

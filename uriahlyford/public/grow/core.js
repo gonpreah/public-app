@@ -3,6 +3,20 @@
    The data files in grow/data/ are copies from the GonPreah app (public/*.js) — keep them in step by hand. */
 var t = function (s) { return s; };            // the data files call t() for translation; English for now
 var Grow = (function () {
+  /* Khmer: the data files carry both languages (name_en / name_km, or [en, km] pairs). When Khmer is chosen we point the
+     English slots at the Khmer text once, here, so the tools need no second code path. */
+  var KM = window.UL_LANG === 'km';
+  if (KM) {
+    var kmFields = function (o) { if (o && typeof o === 'object') Object.keys(o).forEach(function (k) { if (/_km$/.test(k) && o[k] != null) o[k.replace(/_km$/, '_en')] = o[k]; }); };
+    var kmPairs = function (o, depth) {
+      if (!o || typeof o !== 'object' || depth > 4) return;
+      Object.keys(o).forEach(function (k) { var v = o[k];
+        if (Array.isArray(v) && v.length === 2 && typeof v[0] === 'string' && typeof v[1] === 'string' && /[\u1780-\u17ff]/.test(v[1])) v[0] = v[1]; else kmPairs(v, depth + 1); });
+    };
+    (window.GP_APEST || []).forEach(kmFields); (window.GP_APEST_Q || []).forEach(function (q) { if (q.km) q.en = q.km; });
+    [window.GP_PDEEP, window.GP_GSDEEP].forEach(function (m) { if (m) Object.keys(m).forEach(function (k) { kmFields(m[k]); }); });
+    kmPairs(window.GP_SKILLS, 0); kmPairs(window.GP_SPHERE_ROLES, 0); kmPairs(window.GP_SPHERE_INFO, 0);
+  }
   var KEY = 'ul.grow';
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   var mem = load();
@@ -51,7 +65,7 @@ var Grow = (function () {
      through us (the browser may send audio to its own speech service). Where it isn't supported the button hides, and the
      keyboard's microphone still works. ---- */
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition, rec = null, recBtn = null;
-  function voiceLang() { return get('voiceLang') || 'en-US'; }
+  function voiceLang() { return get('voiceLang') || (KM ? 'km-KH' : 'en-US'); }
   function stopVoice() { if (rec) { try { rec.stop(); } catch (e) {} } }
   function voiceButtons(area) {
     if (!SR) return '<p class="g-hint">Tip: tap the microphone on your keyboard to speak your answer.</p>';

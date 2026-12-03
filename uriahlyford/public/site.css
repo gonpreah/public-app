@@ -273,11 +273,8 @@ html:has(.story-page) { scroll-padding-top: 130px; }
 .zw { overflow: hidden; display: block; }
 .zw > img { will-change: transform; }
 html.motion main { overflow-x: clip; }
-html.motion .portrait { will-change: transform; transform-style: preserve-3d; }
-html.motion [data-reveal] { opacity: 0; transition: opacity .9s var(--ease), transform 1.1s var(--ease); transition-delay: var(--d, 0ms); }
-html.motion [data-reveal="up"] { transform: perspective(900px) translateY(80px) rotateX(-22deg) scale(.94); transform-origin: 50% 0; }
-html.motion [data-reveal="card"] { transform: perspective(900px) translateY(140px) rotateX(42deg) scale(.82); transform-origin: 50% 100%; }
-html.motion [data-reveal="side"] { transform: perspective(900px) translateX(120px) rotateY(-32deg) scale(.9); transform-origin: 0 50%; }
+html.motion .portrait { will-change: transform; }
+html.motion [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity .45s ease-out, transform .5s var(--ease); transition-delay: var(--d, 0ms); }
 html.motion [data-reveal].in { opacity: 1; transform: none; }
 /* the story line draws as you scroll */
 html.motion .timeline::before { content: ""; position: absolute; left: 21px; top: 0; bottom: 0; width: 3px; background: var(--spark); transform-origin: 50% 0; transform: scaleY(var(--line, 0)); z-index: 1; border-radius: 3px; }

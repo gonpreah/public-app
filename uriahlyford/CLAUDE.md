@@ -42,6 +42,11 @@ Cambodians follow along (his number), Naomi's two lines are back, the three peop
 no numbers strip. The test holds this on the home page. The no-asks rule below stands, except the DTS invitation on
 /skills/, which he asked for.
 
+**Motion dialled back** (Dec 4, Uriah: "dial back the effects as it limits readability"): text never moves or fades now.
+Only cards, photos and story entries fade up 18px (.45s, no 3D, no rotation); photos drift 14px; the hero photo slides
+24px; no heading drift, no hero text fade, no mouse tilt. The progress bar, count-ups and the story line stay. Keep it
+this quiet: the "made stronger" note below is history.
+
 ## Earlier notes (some sections below have since changed: see above)
 - **Brand**: Uriah's tokens (Paper/Ink, Cobalt points, Marigold warms; Archivo, Hanken Grotesk, one Caveat line;
   the spark), as in brand-from-the-heart/public/app.css. Light and dark follow the phone.

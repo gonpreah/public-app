@@ -93,7 +93,7 @@ for (const [name, vp] of [['story-phone', { width: 390, height: 844 }], ['story-
   await page.close();
 }
 const homeText = (await readFile(join(root, 'index.html'), 'utf8')).replace(/<[^>]+>/g, ' ');
-ok(!/\bI founded\b|\bfounder\b|between (us|the two of us)|3M\+|million/i.test(homeText), 'home keeps the humble tone (no founder / follower-count lines)');
+ok(!/\bI founded\b|between (us|the two of us)|3M\+/i.test(homeText) && /with a team/.test(homeText), 'home keeps the balance: who Uriah is, and that it was done with a team');
 
 const storyHtml = await readFile(join(root, 'story', 'index.html'), 'utf8');
 ok(!/weebly|campaign-archive|eepurl|mailchi\.mp/i.test(storyHtml), 'the story page links no old blog or Mailchimp');

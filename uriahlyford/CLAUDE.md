@@ -35,8 +35,17 @@ it with a team. I did it with Jesus. I did it with good leaders. I was never the
 "founder", no follower counts, no impact numbers; "helped start, with a team"; "we've each been around missions for about
 twenty years" (never "between us"). The facts strip, the Stories section and the impact numbers are OUT of the home page
 (in git history); "Founded" is now "Where we serve". Still there: who we are (a family, missionaries), our story, the
-three teachings. The test holds the tone on the home page. The no-asks rule below stands, except the DTS invitation on
+three teachings. **Then balanced, Dec 4** (Uriah: "Don't go too far away from who I am, balance the two"): the hero
+says "I'm Uriah" with his photo, the profile says he led the team that pioneered Poipet and that around two million
+Cambodians follow along (his number), Naomi's two lines are back, the three people stories are back (no numbers), and
+the three ministries are under "Founded" again with their years (Uriah: "Leave the founded thing I guess it's ok"). Say who he is plainly, always with the team; still no "I founded" and
+no numbers strip. The test holds this on the home page. The no-asks rule below stands, except the DTS invitation on
 /skills/, which he asked for.
+
+**Motion dialled back** (Dec 4, Uriah: "dial back the effects as it limits readability"): text never moves or fades now.
+Only cards, photos and story entries fade up 18px (.45s, no 3D, no rotation); photos drift 14px; the hero photo slides
+24px; no heading drift, no hero text fade, no mouse tilt. The progress bar, count-ups and the story line stay. Keep it
+this quiet: the "made stronger" note below is history.
 
 ## Earlier notes (some sections below have since changed: see above)
 - **Brand**: Uriah's tokens (Paper/Ink, Cobalt points, Marigold warms; Archivo, Hanken Grotesk, one Caveat line;

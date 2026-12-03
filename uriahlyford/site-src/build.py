@@ -231,9 +231,9 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
      f'''  <section class="hero">
     <div class="wrap hero-in">
       <div>
-        <p class="eyebrow">Identity · Purpose · Skills</p>
+        <p class="eyebrow">Uriah Lyford · Cambodia</p>
         <h1>Know who you are. Find what you\'re for. Get equipped to do it.</h1>
-        <p class="lead">A good father helps his kids understand who they are, find their purpose, and learn the skills to live it. That\'s how God fathers us. This site is a small toolbox for that journey: free tests, a life plan, a growth plan and a few teachings.</p>
+        <p class="lead">A good father helps his kids understand who they are, find their purpose, and learn the skills to live it. That\'s how God fathers us. I\'m Uriah, a missionary in Cambodia with my wife Naomi and our two girls, and this site is my toolbox for that journey: free tests, a life plan, a growth plan and the teachings I give.</p>
         <p class="hand">Free. No sign-up. Yours to use.</p>
         <div class="row">
           <a class="btn primary" href="/identity/">Start with identity</a>
@@ -241,7 +241,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
         </div>
       </div>
       <figure class="portrait">
-        <img src="/img/teaching-class.jpg" width="800" height="747" alt="Uriah and Naomi teaching a small class of students around a table">
+        <img src="/img/uriah-speaking.jpg" width="640" height="960" alt="Uriah laughing on stage with a microphone, Khmer words on the screen behind him">
         {BIG_SPARK}
       </figure>
     </div>
@@ -362,7 +362,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
       <div class="prose">
         <p>We\'re Uriah, Naomi, Abi &amp; Cc: a family, and missionaries with YWAM in Cambodia. Naomi and I both did our DTS back in 2003, and we\'ve each been around missions for about twenty years since. We spent fifteen of those on opposite sides of the world and finally found each other in 2018.</p>
         <p>Most of what we do isn\'t a classroom thing. It\'s coffee, long conversations, and helping someone take the next small step. Somebody did that for each of us, and honestly this site is just us trying to pass it on.</p>
-        <p>Nothing here was built alone. Every school, campus and tool we\'ve been part of happened with a team, with good leaders over us, and with Jesus. We\'re grateful we got to help.</p>
+        <p>Over the years I\'ve had the privilege of leading the teams that started YWAM Poipet, YWAM Siem Reap and Gon Preah. None of it was mine alone. Every one of them happened with a team, with good leaders over us, and with Jesus.</p>
         <p><a class="more" href="/story/">Read our whole story, year by year →</a></p>
       </div>
     </div>
@@ -370,18 +370,47 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
       <div class="profiles">
         <article class="profile">
           <h3>Uriah</h3>
-          <p>Grew up on Addy Street in Washougal, Washington. Met Jesus at 18, did a DTS in Honolulu, and was in Cambodia within months. Spent six years teaching English, learning Khmer and helping start a rural Bible school, then walked away for five years, and God brought me back. Helped start YWAM Poipet with a great team in 2016 and became a Cambodian citizen in 2022. Makes videos about Jesus in Khmer, runs half marathons, builds apps, and still loves a good Khmer New Year water fight.</p>
+          <p>Grew up on Addy Street in Washougal, Washington. Met Jesus at 18, did a DTS in Honolulu, and was in Cambodia within months. Spent six years teaching English, learning Khmer and helping start a rural Bible school, then walked away for five years, and God brought me back. Led the team that pioneered YWAM Poipet in 2016, became a Cambodian citizen in 2022, and now talks about Jesus in Khmer with around two million Cambodians who follow along on social media. Also: runs half marathons, builds apps, and still loves a good Khmer New Year water fight.</p>
         </article>
         <article class="profile">
           <h3>Naomi</h3>
-          <p>Born and raised on Oahu, a pastor\'s kid from Aiea. Five years in Chad leading a YWAM base and starting schools, two years in Malaysia starting a school for Burmese refugees, and about five in Myanmar training teachers to start more schools. Has a Master of Arts in Strategic Leadership from Life Pacific University (through its Singapore program) and is ordained with Foursquare. The smartest and funniest person I know, and “Mommy Teacher” to our girls.</p>
+          <p>Born and raised on Oahu, a pastor\'s kid from Aiea. Five years in Chad leading a YWAM base and starting schools, two years in Malaysia starting a school for Burmese refugees (the UN noticed), and about five in Myanmar training teachers to start more schools. Has a Master of Arts in Strategic Leadership from Life Pacific University (through its Singapore program), is ordained with Foursquare, and was LPU\'s 2025 “Beyond Borders” Alumnus of the Year. The smartest and funniest person I know, and “Mommy Teacher” to our girls.</p>
         </article>
       </div>
-      <h3 class="founded-h">Where we serve</h3>
+      <h3 class="founded-h">Founded</h3>
       <div class="founded">
-        <a class="found" href="https://ywamsiemreap.org" rel="noopener"><img src="/img/siem-reap.jpg" width="626" height="608" loading="lazy" alt="The YWAM Siem Reap campus from the air"><b>YWAM Siem Reap</b><small>Where we live and serve now. Come do a DTS with us.</small><span>ywamsiemreap.org →</span></a>
-        <a class="found" href="https://ywampoipet.org" rel="noopener"><img src="/img/poipet.jpg" width="900" height="516" loading="lazy" alt="The YDC Poipet building"><b>YWAM Poipet</b><small>Started with a team in 2016, now led by Leakha.</small><span>ywampoipet.org →</span></a>
+        <a class="found" href="https://ywamsiemreap.org" rel="noopener"><img src="/img/siem-reap.jpg" width="626" height="608" loading="lazy" alt="The YWAM Siem Reap campus from the air"><b>YWAM Siem Reap</b><small>2024 · where we live and lead now. Come do a DTS with us.</small><span>ywamsiemreap.org →</span></a>
+        <a class="found" href="https://ywampoipet.org" rel="noopener"><img src="/img/poipet.jpg" width="900" height="516" loading="lazy" alt="The YDC Poipet building"><b>YWAM Poipet</b><small>2016 · our first campus, now led by Leakha.</small><span>ywampoipet.org →</span></a>
         <a class="found" href="https://gonpreah.org" rel="noopener"><img class="seal" src="/img/gonpreah-seal.jpg" width="416" height="452" loading="lazy" alt="The Gon Preah seal"><b>Gon Preah</b><small>“Child of God” in Khmer: a school, an app and a movement.</small><span>gonpreah.org →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="impact">
+    <div class="wrap">
+      <p class="eyebrow">Stories</p>
+      <h2>Why we do this</h2>
+      <p class="lead measure">Honestly, the best part of all this is watching young Cambodians step into what God made them for. Here are a few of them.</p>
+      <!-- TODO (Uriah): rewrite each story in your own words, and check the details (they were written from the photos). -->
+      <div class="people">
+        <article class="person">
+          <div class="pair">
+            <figure><img src="/img/story-sreyleak-then.jpg" width="600" height="520" loading="lazy" alt="Srey Leak smiling with a class of young children"><figcaption>Then</figcaption></figure>
+            <figure><img src="/img/story-sreyleak-now.jpg" width="700" height="624" loading="lazy" alt="Srey Leak in her graduation gown with Uriah and Naomi"><figcaption>Now</figcaption></figure>
+          </div>
+          <h3>Srey Leak</h3>
+          <p>Srey Leak taught one of our very first kids\' classes, back in the early days. Years later Naomi and I got to stand next to her at her own university graduation. So proud of her.</p>
+        </article>
+        <article class="person">
+          <img src="/img/story-chanya.jpg" width="700" height="762" loading="lazy" alt="Chanya on a big outdoor stage, wearing an artist pass">
+          <h3>Chanya</h3>
+          <p>Chanya joined our staff in Poipet in 2019, singing and leading worship. Since then she\'s been on stage at a Franklin Graham outreach with 26,000 people, and we got to celebrate her graduation together as a family.</p>
+        </article>
+        <article class="person">
+          <img src="/img/story-tinh.jpg" width="700" height="643" loading="lazy" alt="Tinh and Uriah in front of Angkor Wat">
+          <h3>Tinh</h3>
+          <p>Tinh has grown into one of our media leaders, from editing in the studio to leading our very first Social Media School.</p>
+        </article>
       </div>
     </div>
   </section>

@@ -38,7 +38,7 @@ twenty years" (never "between us"). The facts strip, the Stories section and the
 three teachings. **Then balanced, Dec 4** (Uriah: "Don't go too far away from who I am, balance the two"): the hero
 says "I'm Uriah" with his photo, the profile says he led the team that pioneered Poipet and that around two million
 Cambodians follow along (his number), Naomi's two lines are back, the three people stories are back (no numbers), and
-"What we've started, with a team" has its years. Say who he is plainly, always with the team; still no "I founded" and
+the three ministries are under "Founded" again with their years (Uriah: "Leave the founded thing I guess it's ok"). Say who he is plainly, always with the team; still no "I founded" and
 no numbers strip. The test holds this on the home page. The no-asks rule below stands, except the DTS invitation on
 /skills/, which he asked for.
 

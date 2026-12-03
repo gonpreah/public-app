@@ -63,10 +63,11 @@ page = f'''<!doctype html>
   <div class="wrap top-in">
     <a class="brandmark" href="/" aria-label="Uriah Lyford, home">{SPARK}<span>Uriah Lyford</span></a>
     <nav class="links" aria-label="Sections">
-      <a href="/#about">About</a>
-      <a href="/#stories">Stories</a>
-      <a href="/#teaching">Teaching</a>
-      <a href="/story/">Our story</a>
+      <a href="/identity/">Identity</a>
+      <a href="/purpose/">Purpose</a>
+      <a href="/skills/">Skills</a>
+      <a href="/#teaching">Teachings</a>
+      <a href="/story/" aria-current="page">Our story</a>
       <a class="btn primary small" href="/#contact">Say hi</a>
     </nav>
   </div>
@@ -79,8 +80,8 @@ page = f'''<!doctype html>
       <p class="lead measure">Naomi and I both did our DTS in 2003. She went to Chad, Malaysia and Myanmar. I went to Cambodia, walked away, and came back. In 2019 our stories became one. Here it is, year by year, pulled together from our old blog posts and newsletters.</p>
       <div class="story-stats">
         <p><b>2003</b><span>both of us did a DTS</span></p>
-        <p><b>5</b><span>nations we've called home between us</span></p>
-        <p><b>2</b><span>YWAM campuses started</span></p>
+        <p><b>5</b><span>nations we've called home</span></p>
+        <p><b>20</b><span>years or so in missions, each of us</span></p>
         <p><b>2</b><span>girls, Abi &amp; Cc</span></p>
       </div>
     </div>
@@ -93,7 +94,7 @@ page = f'''<!doctype html>
     <div class="wrap narrow">
       <p class="hand">…and we're not done yet.</p>
       <p class="lead">Thanks for reading. Everything we teach is free to take and use.</p>
-      <p class="row" style="justify-content:center"><a class="btn primary" href="/#teaching">Grab the teachings</a><a class="btn ghost" href="/#contact">Say hi</a></p>
+      <p class="row" style="justify-content:center"><a class="btn primary" href="/identity/">Start with identity</a><a class="btn ghost" href="/#teaching">Grab the teachings</a><a class="btn ghost" href="/#contact">Say hi</a></p>
     </div>
   </section>
 </main>

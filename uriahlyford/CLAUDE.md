@@ -1,10 +1,44 @@
 # uriahlyford.com (uriahlyford/) — Uriah's personal site
 
 A separate site from GonPreah, in this folder of the repo: its own Netlify site (base directory `uriahlyford`,
-publish `public`, no build), a plain static page — `public/index.html` + `public/site.css`, no framework, no JS
-beyond the footer year. Started Dec 2026 (Uriah: "begin website build for uriahlyford.com").
+publish `public`, no build on Netlify), plain static pages + `public/site.css`, no framework. Started Dec 2026 (Uriah: "begin website build for uriahlyford.com").
 GonPreah's rules (no YWAM on screen, Khmer) don't apply here: it's English and says YWAM.
 
+## Identity · Purpose · Skills (Dec 3 2026 — what the site is FOR now)
+Uriah: "The goal of the site is not to promote me necessarily or get money. It's really a place to help people grow …
+a good father helps their child to understand their identity, find their purpose, and then help them be equipped with
+the skills to accomplish that purpose." So the site is three steps, in that order, each a hub with a very short teaching
+(three panels: a word, an idea, references only — no Bible text quoted at length) and free web tools (pages, not an app):
+- **/identity/** (Loved, Designed, Equipped) → `/identity/type/` (40 questions, 16 types), `/identity/strengths/` (GP
+  Strengths, 102 pairs, Top 5), `/identity/gifts/` (five-fold, 30 questions).
+- **/purpose/** (Received, Costly, For others — Uriah: "your purpose should be mixed with some pain … going to the nations,
+  make disciples, serving the poor, the least, the last, leave the 99"; Romans 8:17) → `/purpose/wheel/` (the Called
+  course's outer and inner wheels, 1–10, a goal for the five lowest) and `/purpose/plan/` (ten chapters of guided writing:
+  before you write, where you've come from, how God made you, what breaks your heart + five minutes listening, the road
+  you don't want, count the cost, five years, the end of the story, three goals, a purpose sentence; print / copy).
+  **Voice**: 🎙 Speak on every box, English or ខ្មែរ, with the browser's own speech recognition (free, no API key; where
+  a browser has none, a tip to use the keyboard's microphone). A paid transcription API would need a server and a key.
+- **/skills/** (Faithful, Skilled, Together) → pick 1–2 spheres (★ from the identity results), up to 3 kinds of work, then
+  a growth plan: **a DTS first** ("push our DTS big time … come study with us": ywamsiemreap.org, ywampoipet.org,
+  ywam.org/dts), a 12-week "internship in a box" per role, and per skill free courses (Coursera, Harvard, CS50, Khan,
+  BibleProject, Duolingo, YouTube / Udemy searches), books and one thing to practise, with tick boxes. The catalog is
+  `CAT` in `public/grow/skills.js`; links were checked Dec 3 2026.
+**Code**: `site-src/build.py` writes the home page and all eight pages (one header, nav and footer) — edit it, run
+`python3 uriahlyford/site-src/build.py`, commit the output; never hand-edit those index.html files. `public/grow/`:
+`core.js` (store, voice, status chips), `tests.js`, `wheel.js`, `plan.js`, `skills.js`, and `data/*.js` — copies of the
+GonPreah app's personality.js, gpstrengths.js, apest.js, deeper-types.js, deeper-strengths.js, spheres.js (fix content in
+both). **Everything a person answers stays on their device** (localStorage `ul.grow`); nothing is sent anywhere, no
+account — the pages say so; keep it true. English only for now; the data files already carry Khmer (Uriah: Khmer + English
+for the whole site "later").
+**Tone** (Uriah, same day: "I don't like making the website sound braggadocious at all … everything I've ever done, I did
+it with a team. I did it with Jesus. I did it with good leaders. I was never the only founder"): no "I founded", no
+"founder", no follower counts, no impact numbers; "helped start, with a team"; "we've each been around missions for about
+twenty years" (never "between us"). The facts strip, the Stories section and the impact numbers are OUT of the home page
+(in git history); "Founded" is now "Where we serve". Still there: who we are (a family, missionaries), our story, the
+three teachings. The test holds the tone on the home page. The no-asks rule below stands, except the DTS invitation on
+/skills/, which he asked for.
+
+## Earlier notes (some sections below have since changed: see above)
 - **Brand**: Uriah's tokens (Paper/Ink, Cobalt points, Marigold warms; Archivo, Hanken Grotesk, one Caveat line;
   the spark), as in brand-from-the-heart/public/app.css. Light and dark follow the phone.
 - **Words** in Uriah's voice (the my-writing-style skill): warm, plain, no corporate phrasing. Only facts we know;

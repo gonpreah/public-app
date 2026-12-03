@@ -69,7 +69,7 @@ def page(path, title, desc, body, here='', scripts=(), cls=''):
 
 
 def steps(on):
-    items = [('identity', '/identity/', 'Identity', 'who you are'), ('purpose', '/purpose/', 'Purpose', 'what you\'re for'), ('skills', '/skills/', 'Skills', 'how you\'ll do it')]
+    items = [('identity', '/identity/', 'Identity', 'who you are'), ('purpose', '/purpose/', 'Purpose', 'what you\'re made for'), ('skills', '/skills/', 'Skills', 'how you\'ll do it')]
     return '<nav class="g-steps" aria-label="The three steps">' + ''.join(
         '<a href="%s"%s><b>%d</b><span>%s<small>%s</small></span></a>' % (u, ' class="on" aria-current="step"' if k == on else '', i + 1, n, s) for i, (k, u, n, s) in enumerate(items)) + '</nav>'
 
@@ -160,7 +160,7 @@ tool_page('/identity/gifts/', 'identity', '/identity/', 'Identity', 'Identity ·
           'Five-fold gifts test (APEST), free · Uriah Lyford', 'A free five-fold ministry gifts test from Ephesians 4:11: apostle, prophet, evangelist, shepherd, teacher. No sign-up.')
 
 # ---------------------------------------------------------------- Purpose
-page('/purpose/', 'Purpose · what you\'re for · Uriah Lyford',
+page('/purpose/', 'Purpose · what you\'re made for · Uriah Lyford',
      'Find your purpose: a short teaching on calling and what it costs, a Wheel of Life check, and a guided life plan you can write or speak in English or Khmer.',
      hub_hero('purpose', 'Step 2 · Purpose', 'What did God make you for?',
               'Not "what do I want to be?" Anyone can answer that, and the answer usually has a nice car in it. The better question is who made you, who he\'s sending you to, and what you\'re willing to carry to get there.',
@@ -232,7 +232,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
     <div class="wrap hero-in">
       <div>
         <p class="eyebrow">Uriah Lyford · Cambodia</p>
-        <h1>Know who you are. Find what you\'re for. Get equipped to do it.</h1>
+        <h1>Know who you are. Find what you\'re made for. Get equipped to do it.</h1>
         <p class="lead">A good father helps his kids understand who they are, find their purpose, and learn the skills to live it. That\'s how God fathers us. I\'m Uriah, a missionary in Cambodia with my wife Naomi and our two girls, and this site is my toolbox for that journey: free tests, a life plan, a growth plan and the teachings I give.</p>
         <p class="hand">Free. No sign-up. Yours to use.</p>
         <div class="row">
@@ -267,7 +267,7 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
         <a class="pillar" href="/purpose/" data-reveal="card" style="--d:100ms">
           <p class="pillar-n">2</p>
           <h3>Purpose</h3>
-          <p class="pillar-q">What am I for?</p>
+          <p class="pillar-q">What am I made for?</p>
           <p>What breaks your heart, who he\'s sending you to, and what you\'re willing to lay down. Written or spoken, in English or Khmer.</p>
           <ul class="pillar-list">
             <li>Wheel of Life <span class="g-status" data-done="wheel"></span></li>

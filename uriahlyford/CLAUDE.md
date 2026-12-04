@@ -28,8 +28,7 @@ the skills to accomplish that purpose." So the site is three steps, in that orde
 `core.js` (store, voice, status chips), `tests.js`, `wheel.js`, `plan.js`, `skills.js`, and `data/*.js` — copies of the
 GonPreah app's personality.js, gpstrengths.js, apest.js, deeper-types.js, deeper-strengths.js, spheres.js (fix content in
 both). **Everything a person answers stays on their device** (localStorage `ul.grow`); nothing is sent anywhere, no
-account — the pages say so; keep it true. English only for now; the data files already carry Khmer (Uriah: Khmer + English
-for the whole site "later").
+account — the pages say so; keep it true. English and Khmer (below).
 **Tone** (Uriah, same day: "I don't like making the website sound braggadocious at all … everything I've ever done, I did
 it with a team. I did it with Jesus. I did it with good leaders. I was never the only founder"): no "I founded", no
 "founder", no follower counts, no impact numbers; "helped start, with a team"; "we've each been around missions for about
@@ -46,6 +45,30 @@ no numbers strip. The test holds this on the home page. The no-asks rule below s
 Only cards, photos and story entries fade up 18px (.45s, no 3D, no rotation); photos drift 14px; the hero photo slides
 24px; no heading drift, no hero text fade, no mouse tilt. The progress bar, count-ups and the story line stay. Keep it
 this quiet: the "made stronger" note below is history.
+
+**Friendly home** (Dec 4, Uriah: "look at aliabdaal.com to get the similar layout and vibe but true to me and who I am and
+my family as well"): that site blocks automated browsers, so this was built from memory of its shape, not a copy — a warm
+first-person hello ("Hey friend 👋 I'm Uriah."), the FAMILY photo up front in a soft blob with Uriah speaking as a small
+round photo, chips for what's here, the three steps as soft colour cards (`.tint-blue/gold/green/pink`), an "Explore" grid
+of eight tiles, the teachings, "Hi, we're the Lyfords", the stories, and four story posts as cards. Same brand tokens and
+fonts; no email sign-up box (no asks). The "What am I made for?" wording is his.
+
+## Khmer (Dec 4 2026, Uriah: "Add Khmer toggle and in the English a bit as well to champion Khmer language")
+A **ខ្មែរ / English** button in the header on every page (`[data-lang-toggle]`; the phone remembers `ul.lang`). English
+is the page; `public/i18n.js` swaps in Khmer by exact match — whole text nodes, or the inner HTML of a small element with
+inline tags — from `public/km.js`, loaded only when Khmer is chosen, and keeps watching so the tools' screens are
+translated as they draw. Labels made of pieces ("★ Business & economy", "ISTJ · Steward", "Find my type →") are tried
+piece by piece; counted ones use `patterns`. What people type is never touched; `data-noi18n` keeps something as written.
+`public/km.js` is BUILT: `node site-src/km-build.cjs` (after build.py) opens every page and walks every tool, then finds
+Khmer in `site-src/km.json` (this site's own words: **drafts by Claude, unreviewed — have a native speaker read them, the
+teaching panels and the life plan's questions first**) and then in the GonPreah app's dictionaries (`../public/km.js`,
+`km-app.js`: the test questions, types, strengths, wheels). `site-src/km-missing.json` lists what stays English (names,
+book and course titles). After changing any wording: build.py, then km-build.cjs, then add Khmer for what km-missing shows.
+The data with both languages (`*_km`, `[en, km]`) is switched once in `grow/core.js`; voice defaults to Khmer in Khmer.
+Fonts: Kantumruy Pro, taller lines, no capitals or letter-spacing (`html.km`). **Not in Khmer yet**: the story page's
+entries (only its header and footer), the three slide decks, type names (ISTJ · Steward stay as in the app).
+**Khmer in the English site**: "សួស្តី!" beside the hello, អត្តសញ្ញាណ · គោលបំណង · ជំនាញ under the three steps, and a dark
+band "គេហទំព័រនេះនិយាយភាសាខ្មែរ — This site speaks Khmer" with a button (`.kh-only-en`, hidden in Khmer).
 
 ## Earlier notes (some sections below have since changed: see above)
 - **Brand**: Uriah's tokens (Paper/Ink, Cobalt points, Marigold warms; Archivo, Hanken Grotesk, one Caveat line;

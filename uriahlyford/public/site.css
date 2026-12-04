@@ -479,3 +479,59 @@ html.motion .timeline::before { content: ""; position: absolute; left: 21px; top
   html.motion [data-reveal] { opacity: 1 !important; transform: none !important; }
 }
 .g-tool-sec .eyebrow { margin-bottom: 12px; }
+
+
+/* ============ Friendly home (Dec 4 2026): a warm hello, the family up front, soft colour cards ============ */
+:root { --t-blue: #e4eaff; --t-gold: #ffefcc; --t-green: #dff2e3; --t-pink: #fde4df; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --t-blue: #1c2340; --t-gold: #33290f; --t-green: #16291c; --t-pink: #33201c; } }
+.tint-blue { --tint: var(--t-blue); } .tint-gold { --tint: var(--t-gold); } .tint-green { --tint: var(--t-green); } .tint-pink { --tint: var(--t-pink); }
+.hi .hero-in { grid-template-columns: 1.15fr .85fr; }
+@media (max-width: 820px) { .hi .hero-in { grid-template-columns: 1fr; } }
+.hi-hand { font-size: 2.4rem; margin: 0 0 4px; } .wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.4s ease-in-out 1; }
+@keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-8deg); } }
+@media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
+.hi h1 { font-size: clamp(3.2rem, 9vw, 6rem); margin: 0 0 .15em; }
+.hi-sub { font: 700 clamp(1.35rem, 3vw, 1.9rem)/1.25 var(--display); color: var(--head); letter-spacing: -0.015em; margin: 0 0 .7em; max-width: 20em; }
+.hi-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; padding: 0; }
+.hi-chips li { padding: 7px 14px; border-radius: 99px; background: var(--card); border: 2px solid var(--line); font-weight: 600; font-size: .95rem; color: var(--head); }
+.hi-photos { position: relative; margin: 0; padding: 0 0 34px; }
+.hi-main { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 44% 56% 52% 48% / 46% 44% 56% 54%; background: var(--t-gold); box-shadow: 0 0 0 12px var(--t-gold); }
+.hi-small { position: absolute; left: -18px; bottom: 30px; width: 36%; aspect-ratio: 1; object-fit: cover; object-position: 50% 18%; border-radius: 50%; border: 6px solid var(--bg); box-shadow: 0 8px 24px rgba(23,21,15,.18); }
+.hi-photos .hero-spark { right: -6px; top: -10px; bottom: auto; width: 84px; height: 84px; }
+.hi-photos figcaption { position: absolute; right: 8px; bottom: 0; font-size: 1.5rem; margin: 0; transform: rotate(-3deg); }
+@media (max-width: 820px) { .hi-photos { max-width: 420px; margin: 8px auto 0; } .hi-small { left: -6px; } .hi-photos .hero-spark { right: 0; } }
+.pillar[class*="tint-"] { background: var(--tint); border-color: transparent; } .pillar[class*="tint-"] .pillar-n { color: var(--card); opacity: .7; }
+.pillar[class*="tint-"] .pillar-list li { border-top-color: color-mix(in srgb, var(--head) 12%, transparent); }
+#path.band { background: none; padding-top: 0; }
+.explore { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
+@media (max-width: 900px) { .explore { grid-template-columns: 1fr 1fr; } }
+.ex { display: grid; gap: 4px; align-content: start; padding: 20px 18px; border-radius: 20px; background: var(--tint); text-decoration: none; color: var(--ink); transition: transform var(--quick); }
+.ex:hover { transform: translateY(-4px) rotate(-1deg); }
+.ex-i { font-size: 2rem; line-height: 1; margin-bottom: 8px; } .ex b { font: 800 1.12rem/1.2 var(--display); color: var(--head); } .ex small { color: var(--muted); font-size: .9rem; line-height: 1.3; }
+.posts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 24px 0; }
+@media (max-width: 900px) { .posts { grid-template-columns: 1fr 1fr; } } @media (max-width: 480px) { .posts { grid-template-columns: 1fr; } }
+.post { display: flex; flex-direction: column; gap: 8px; min-height: 190px; padding: 20px; border-radius: 20px; background: var(--tint); text-decoration: none; color: var(--ink); transition: transform var(--quick); }
+.post:hover { transform: translateY(-4px); } .post time { font: 900 2.2rem/1 var(--display); letter-spacing: -0.03em; color: var(--head); }
+.post b { font: 700 1.1rem/1.3 var(--display); color: var(--head); } .post span { margin-top: auto; font-weight: 700; color: var(--accent); }
+.card, .teach, .profile, .g-tool, .form { border-radius: 20px; }
+
+/* ============ Khmer (i18n.js sets html.km) ============ */
+.lang-btn { flex: none; min-height: 40px; padding: 6px 14px; margin-right: 4px; border-radius: 99px; border: 2px solid var(--line); background: var(--card); color: var(--head); font: 700 .95rem/1.2 'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer OS', var(--font); cursor: pointer; }
+.lang-btn:hover { border-color: var(--accent); }
+[lang="km"], .kh { font-family: 'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer OS Battambang', 'Khmer OS', sans-serif; letter-spacing: 0; }
+html.km { --font: 'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer OS Battambang', 'Khmer OS', system-ui, sans-serif; --display: 'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer OS', 'Archivo', sans-serif; --hand: 'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer OS', cursive; }
+html.km body { line-height: 1.85; } html.km h1, html.km h2, html.km h3, html.km .q-text, html.km .p-big, html.km .hi-sub { line-height: 1.45; letter-spacing: 0; font-weight: 700; }
+html.km h1 { font-size: clamp(2rem, 5.4vw, 3.6rem); } html.km .hi h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); }
+html.km .eyebrow, html.km .tag, html.km .t-ref, html.km .g-count, html.km .q-scale { letter-spacing: 0; text-transform: none; font-size: .9rem; line-height: 1.5; }
+html.km .hand, html.km .t-word, html.km .pillar-q { font-weight: 600; font-size: 1.35rem; line-height: 1.5; } html.km .t-word { font-size: 1.8rem; }
+html.km .btn { line-height: 1.5; }
+.kh-sub { display: block; font: 600 .5em/1.5 'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer OS', sans-serif; color: var(--accent); letter-spacing: 0; margin-top: .15em; }
+html.km .kh-sub, html.km .kh-only-en { display: none; }
+@media (max-width: 760px) { .links .lang-btn { display: block; order: -1; min-height: 34px; padding: 3px 12px; margin: 0 4px 0 0; } }
+
+.hi-kh { font-size: .7em; color: var(--marigold); margin-left: 6px; } @media (prefers-color-scheme: light) { .hi-kh { color: #c47f00; } }
+.pillar-kh { position: relative; font-size: 1.05rem; margin: 2px 0 0; } .pillar-kh + .pillar-q { margin-top: 0; }
+.kh-band { background: var(--ink-0); color: var(--paper-2); padding: clamp(40px, 6vw, 64px) 0; } .kh-band b { color: var(--paper); }
+.kh-band-in { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 5vw, 56px); align-items: center; } @media (max-width: 820px) { .kh-band-in { grid-template-columns: 1fr; } }
+.kh-big { font-size: clamp(1.9rem, 4.6vw, 3rem); font-weight: 700; line-height: 1.5; color: var(--marigold); margin: 0; }
+.kh-band .btn.primary { background: var(--marigold); color: var(--ink-0); font-family: 'Kantumruy Pro', 'Noto Sans Khmer', sans-serif; }

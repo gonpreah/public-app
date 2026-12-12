@@ -413,7 +413,18 @@ page('/', 'Uriah Lyford · Identity, purpose, skills',
           <h3>Naomi</h3>
           <p>Born and raised on Oahu, a pastor\'s kid from Aiea. Five years in Chad leading a YWAM base and starting schools, two years in Malaysia starting a school for Burmese refugees (the UN noticed), and about five in Myanmar training teachers to start more schools. Has a Master of Arts in Strategic Leadership from Life Pacific University (through its Singapore program), is ordained with Foursquare, and was LPU\'s 2025 “Beyond Borders” Alumnus of the Year. The smartest and funniest person I know, and “Mommy Teacher” to our girls.</p>
         </article>
+        <article class="profile kid">
+          <h3>Abi</h3>
+          <p class="hand own">in her own words</p>
+          <p>Hi, I\'m Abi! I\'m 7 years old and I\'m in first grade. I\'m really good at both Khmer and English, I\'m the best English speaker in my class, and I\'m very talented.</p>
+        </article>
+        <article class="profile kid">
+          <h3>Cc</h3>
+          <p class="hand own">in her own words</p>
+          <p>Hi, I\'m Cc! I\'m 6 years old and I\'m in kindergarten. I still like kindergarten more than first grade, because we have a reading tent and toys. They don\'t have any toys in first grade. I want the world to know.</p>
+        </article>
       </div>
+      <p class="kids-hi hand">Hello to everyone, from Abi and Cc! 👋</p>
       <h3 class="founded-h">Founded</h3>
       <div class="founded">
         <a class="found" href="https://ywamsiemreap.org" rel="noopener"><img src="/img/siem-reap.jpg" width="626" height="608" loading="lazy" alt="The YWAM Siem Reap campus from the air"><b>YWAM Siem Reap</b><small>2024 · where we live and lead now. Come do a DTS with us.</small><span>ywamsiemreap.org →</span></a>

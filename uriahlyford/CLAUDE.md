@@ -121,3 +121,8 @@ band "គេហទំព័រនេះនិយាយភាសាខ្មែ�
   a `git archive` of main (the netlify-mcp deploy, run inside `uriahlyford/`). The domain uriahlyford.com was bought on
   Netlify (Netlify DNS) and attached to the site by Uriah on Dec 1 2026; www and http redirect to https://uriahlyford.com.
 - Deploy only when Uriah says so (the same rule as the rest of the repo).
+
+## The girls' notes (Dec 2026)
+Uriah's daughters asked to say something themselves: in "Hi, we're the Lyfords", two cards (`.profile.kid`, "in her own
+words") — Abi (7, first grade) and Cc (6, kindergarten) — and "Hello to everyone, from Abi and Cc!". Their words as
+Uriah passed them on; ages and grades only, no school name. Khmer drafts in km.json.
